@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeux Anniversaire Djamilla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Cinzel:wght@500;700;900&family=Manrope:wght@400;600;700;800&family=Pirata+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="celebrationCanvas"></canvas>
+  <div class="one-piece-bg" aria-hidden="true">
+    <video
+      id="onePieceBackgroundVideo"
+      class="bg-video"
+      preload="auto"
+      autoplay
+      loop
+      playsinline
+      webkit-playsinline="true"
+    ></video>
+    <div class="bg-tint"></div>
+  </div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <header class="hero reveal">
+    <p class="eyebrow">24 Fevrier 2011 &bull; Kinshasa</p>
+    <p class="crew-banner">Wanted: La reine du jour de l'equipage</p>
+    <h1>
+      Joyeux Anniversaire
+      <span>Djamilla Nseya Kabamba</span>
+    </h1>
+    <p class="lead">
+      Pour une fille reveuse, passionnee de musique, anime, manga et fan de One Piece.
+      Cap sur une nouvelle aventure, avec un coeur puissant et des reves sans limite.
+    </p>
+    <div class="hero-actions">
+      <a href="#gallery" class="btn btn-primary">Voir les souvenirs</a>
+      <button id="surpriseBtn" class="btn btn-ghost" type="button">Lancer la surprise</button>
+    </div>
+    <article class="wanted-card">
+      <p class="wanted-label">Wanted</p>
+      <h2 class="wanted-name">Djamilla Nseya Kabamba</h2>
+      <p class="wanted-bounty">
+        Prime: <span id="bountyValue" data-target="1500000000">0</span> Berrys
+      </p>
+      <p class="wanted-note">Dead or Alive • Reine de l'equipage</p>
+    </article>
+    <div class="identity-grid">
+      <article class="id-card">
+        <h2>Prenom</h2>
+        <p>Djamilla</p>
+      </article>
+      <article class="id-card">
+        <h2>Post nom</h2>
+        <p>Kabamba</p>
+      </article>
+      <article class="id-card">
+        <h2>Nom</h2>
+        <p>Nseya</p>
+      </article>
+      <article class="id-card">
+        <h2>Age</h2>
+        <p><span id="ageValue">15</span> ans</p>
+      </article>
+    </div>
+  </header>
+
+  <main>
+    <section class="countdown-section reveal">
+      <h2>Prochain niveau de pirate</h2>
+      <p>Compte a rebours vers ses 16 ans</p>
+      <div class="countdown-grid" id="countdown">
+        <article class="count-item">
+          <span id="days">00</span>
+          <small>Jours</small>
+        </article>
+        <article class="count-item">
+          <span id="hours">00</span>
+          <small>Heures</small>
+        </article>
+        <article class="count-item">
+          <span id="minutes">00</span>
+          <small>Minutes</small>
+        </article>
+        <article class="count-item">
+          <span id="seconds">00</span>
+          <small>Secondes</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="profile reveal">
+      <h2>Profil de Djamilla</h2>
+      <p class="profile-text">
+        Djamilla est une fille reveuse avec une imagination debordante.
+        Elle adore la musique, les univers anime et manga, et vit ses passions avec force.
+        Son coeur de fan One Piece lui rappelle chaque jour que les liens forts et les reves sont precieux.
+      </p>
+      <div class="tags">
+        <span>Musique</span>
+        <span>Anime</span>
+        <span>Manga</span>
+        <span>One Piece</span>
+        <span>Reves</span>
+        <span>Amitie</span>
+      </div>
+      <blockquote id="quoteBox"></blockquote>
+    </section>
+
+    <section class="gallery-section reveal" id="gallery">
+      <div class="section-head">
+        <h2>Journal de bord photo</h2>
+        <p>Photos souvenirs</p>
+        <button id="printPhotosBtn" class="btn btn-ghost" type="button">Imprimer les photos</button>
+      </div>
+      <div id="imageGallery" class="masonry-grid"></div>
+    </section>
+
+    <section class="videos-section reveal">
+      <div class="section-head">
+        <h2>Archives video du navire</h2>
+        <p>Des souvenirs qui bougent</p>
+      </div>
+      <div id="videoGrid" class="video-grid"></div>
+    </section>
+
+    <section class="final-message reveal">
+      <h2>Message du capitaine</h2>
+      <p>
+        Djamilla, garde ton ame libre, ton style unique et ton feu interieur.
+        Que cette nouvelle annee t'offre des vagues de joie, de musique et d'aventures incroyables.
+      </p>
+      <button id="megaCelebrateBtn" class="btn btn-primary" type="button">Grand festival du crew</button>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="closeLightbox" class="close-lightbox" type="button" aria-label="Fermer la photo">&times;</button>
+    <img id="lightboxImage" src="" alt="Souvenir agrandi">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
